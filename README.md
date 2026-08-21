@@ -142,6 +142,7 @@ The @agent-team-configurator automatically sets up your perfect AI development t
 
 - [Creating Custom Agents](docs/creating-agents.md) - Build specialists for your needs  
 - [Best Practices](docs/best-practices.md) - Get the most from your AI team
+- [Repository Evaluation](docs/repo-evaluation.md) - Architecture walkthrough and audit of docs-vs-code inconsistencies (PT-BR)
 
 ## 💬 Join The Community
 
